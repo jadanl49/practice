@@ -19,7 +19,7 @@ def filtering(x, y):
         if anime["score"] > 9.0:
             print(anime["title"], anime["score"])
             count += 1
-    print(count)
+    print(f"There are {count} different animes!")
 filtering(0, len(anime_list))
     
 
@@ -29,8 +29,17 @@ filtering(0, len(anime_list))
 # Calculate and print the average score of all the anime
 # in the list. Round the answer to 2 decimal places.
 # ------------------------------------------------------------
-
-
+def accumulator(x, y):  
+    for i in range(x, y):
+        average = []
+        average = int
+        score = 0
+        anime = anime_list[i]
+        if anime["score"] > 0.0:
+            average.append(anime["score"])
+        average/i == score
+    print(score)
+accumulator(0, len(anime_list))
 
 
 # ------------------------------------------------------------
