@@ -11,7 +11,7 @@ anime_list = data["data"]   # a list of 25 anime (each one is a dictionary)
 # Print the title and score of every anime with a score
 # greater than 9.0. Then print how many there were.
 # ------------------------------------------------------------
-
+""" 
 def filtering(x, y):
     count = 0
     for i in range(x, y):
@@ -21,7 +21,7 @@ def filtering(x, y):
             count += 1
     print(f"There are {count} different animes!")
 filtering(0, len(anime_list))
-    
+     """
 
 
 # ------------------------------------------------------------
@@ -30,15 +30,23 @@ filtering(0, len(anime_list))
 # in the list. Round the answer to 2 decimal places.
 # ------------------------------------------------------------
 def accumulator(x, y):  
+    average = 0
+    score = 0
+    z = 0
     for i in range(x, y):
-        average = []
-        average = int
-        score = 0
         anime = anime_list[i]
-        if anime["score"] > 0.0:
-            average.append(anime["score"])
-        average/i == score
-    print(score)
+        rating = anime["score"]
+        print(anime["score"])
+        average += rating
+        print(average)
+        score += 1
+        print(score)
+        average//score == z      
+        print(z)
+    
+
+
+    
 accumulator(0, len(anime_list))
 
 
