@@ -36,17 +36,14 @@ def accumulator(x, y):
     for i in range(x, y):
         anime = anime_list[i]
         rating = anime["score"]
-        print(anime["score"])
+        
         average += rating
-        print(average)
+       
         score += 1
-        print(score)
-        average//score == z      
-        print(z)
-    
+     
+        average//score == z  
 
-
-    
+    print(f"Your average is {average/score:.2f}")
 accumulator(0, len(anime_list))
 
 
@@ -57,8 +54,20 @@ accumulator(0, len(anime_list))
 # Hint: look closely at the "episodes" values. Does every
 # anime have a number?
 # ------------------------------------------------------------
+def max(x,y):
+    shows = 0
+    for i in range(x,y):
+        anime = anime_list[i]
+        print(anime["episodes"])
+        shows +=1 
+    print(shows)
 
 
+
+
+
+max(0,len(anime_list))
+#4 SHOWS NO EPISODE
 
 
 # ------------------------------------------------------------
