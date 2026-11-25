@@ -54,13 +54,17 @@ accumulator(0, len(anime_list))
 # Hint: look closely at the "episodes" values. Does every
 # anime have a number?
 # ------------------------------------------------------------
-def max(x,y):
-    shows = 0
-    for i in range(x,y):
-        anime = anime_list[i]
-        print(anime["episodes"])
-        shows +=1 
-    print(shows)
+def maximum(x, y):
+    top = []
+    for high in range(x, y):
+        if anime_list[high]["episodes"] is not None:
+            top.append(anime_list[high]["episodes"])
+    for high in range(x, y):
+        if max(top) == anime_list[high]["episodes"]:
+            print(f"The anime with the most episodes is {anime_list[high]['title']} with {anime_list[high]['episodes']} episodes. ")
+maximum(0, len(anime_list))
+                
+            
 
 
 
