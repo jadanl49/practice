@@ -81,3 +81,11 @@ max(0,len(anime_list))
 # Print the title of every anime that has the genre "Comedy".
 # ------------------------------------------------------------
 
+def genrefinder(x, y):
+    genrelist= []
+    for item in anime_list:
+        for i in item["genres"]:
+            if "Comedy" in i['name']:
+                genrelist.append(item["title"])
+    print(f'These are the animes that have the comedy genre {genrelist}')
+genrefinder(0,len(anime_list))
